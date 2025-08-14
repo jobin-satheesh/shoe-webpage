@@ -1,0 +1,170 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar-brand {
+    font-size: 2rem;
+    color: black;
+    font-family: "Lobster", sans-serif;
+}
+
+.navbar-brand:hover {
+    color: black;
+    border-radius: 5px;
+    color: #fff;
+    transform: scale(2.05);
+    transition: all 0.3s ease-in-out;
+    background: linear-gradient(45deg, #ff6f61, #ffcc70);
+    border-radius: 5px;
+
+
+
+}
+
+.nav-link {
+    margin-right: 10px;
+    margin-left: 10px;
+    color: black;
+    font-family: "Playwrite AU QLD", cursive;
+    text-transform: uppercase;
+
+}
+
+.nav-link:hover {
+    color: black;
+    transform: scale(2.05);
+    transition: all 0.3s ease-in-out;
+    background: linear-gradient(45deg, #ff6f61, #ffcc70);
+    border-radius: 5px;
+
+}
+
+.search {
+    height: 40px;
+    width: 180px;
+    border-radius: 60px;
+    outline: none;
+    margin-right: -35px;
+    font-family: "Playwrite AU QLD", cursive;
+    border: 2px solid rgb(248, 26, 92);
+}
+
+.btn0 {
+    height: 40px;
+    width: 70px;
+    outline: none;
+    border: none;
+    background: rgb(248, 26, 92);
+    color: white;
+    border-radius: 60px;
+    font-weight: 700;
+}
+
+.main {
+    background: url(./images\ 7/shoe.jpeg)no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+.main h1 {
+    font-size: 4rem;
+    font-weight: 700;
+
+}
+
+.btn1 {
+    height: 45px;
+    width: 35%;
+    border: none;
+    outline: none;
+    background-color: rgb(248, 26, 92);
+    color: white;
+    font-weight: 700;
+    border-radius: 60px;
+    background: linear-gradient(45deg, #ff6f61, #ffcc70);
+
+    border-radius: 5px;
+
+}
+
+.card-text {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.animate__backInDown {
+    --animate-duration: 2s;
+}
+
+.card:hover {
+    box-shadow: 30px;
+}
+.about{
+      font-family: "Exile", system-ui;
+      background-color: blueviolet;
+}
+.about-head{
+      font-family: "Lobster", sans-serif;
+     font-size: 170px;
+     background-color: blueviolet;
+}
+#contact{
+    margin: 8% 8% 8% 8%;
+    text-align: center;
+}
+.iconcollection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+.icon{
+    /* border: solid; */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 10px;
+
+}
+.icon:hover{
+    background-image: linear-gradient(to bottom right,green,blueviolet);
+}
+.icon:hover .brands{
+    color: white;
+    animation: rotate 3s;
+}
+@keyframes rotate{
+    0%{
+        transform: rotate(30deg);
+    }
+     20%{
+        transform: rotate(-30deg);
+    }
+     40%{
+        transform: rotate(30deg);
+    }
+     60%{
+        transform: rotate(-30deg);
+    }
+     80%{
+        transform: rotate(30deg);
+    }
+     100%{
+        transform: rotate(-30deg);
+    }
+}
+li{
+    list-style: none;
+}
+.no-wrap{
+    color: rgb(162, 149, 149);
+    text-decoration: none;
+}
